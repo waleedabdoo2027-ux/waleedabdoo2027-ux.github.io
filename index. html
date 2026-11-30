@@ -13,7 +13,6 @@ a{display:inline-block;background:#25D366;color:#fff;padding:12px 25px;border-ra
 </head>
 <body>
 <h1>أهلاً بيك في موقعي 👋</h1>
-<p>ده أول موقع ليا على GitHub Pages</p>
 <a href="#">تواصل معايا</a>
 </body>
 </html>
